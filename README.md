@@ -4,7 +4,7 @@ QuickAI is an AI-powered content generation platform that helps users create blo
 
 ## Live Demo
 
-🌐 Live Application: https://quick-ai-frontend-eight.vercel.app
+🌐 Live Application: https://quick-ai-frontend-n17ovili9-gaurav-0717s-projects.vercel.app/
 
 ## Features
 
